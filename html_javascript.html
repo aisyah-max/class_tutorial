@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML JAVASCRIPT</title>
+</head>
+<body>
+
+<center><iframe src="https://free.timeanddate.com/clock/ia6sk64u/n122/fn6/fs16/fcff0/tc000/ftbi/bas2/bat2/bacfff/pa8/tt0/tw1/th1/ta1/tb4" frameborder="0" width="216" height="59"></iframe></center>
+
+<center><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3969.6952332794053!2d102.27081621061248!3d5.756931694201375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31b68fe65e3204eb%3A0xa006e56b9730a2c8!2sUiTM%20Kelantan%2C%20Kampung%20Belukar%2C%2018500%20Bandar%20Machang%2C%20Kelantan!5e0!3m2!1sen!2smy!4v1765072406954!5m2!1sen!2smy" width="600" height="450" style="border:3px dashed black;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></center>
+
+	<h2>JAVASCRIPT CHANGE THE CONTENT</h2>
+	<p id="content1">DO YOU KNOW WHO I AM????</p>
+	<button type="button" onclick='document.getElementById("content1").innerHTML="YES I KNOW YOU"'>change content</button>
+
+	<h2>Javascript Change Style</h2>
+	<p id="style1">Javascript change the style of this content</p>
+	<script>
+		function myStyle()
+		{
+			document.getElementById("style1")
+				.style.fontSize="45px";
+			document.getElementById("style1")
+				.style.color="khaki";
+			document.getElementById("style1")
+				.style.backgroundColor="lightyellow";
+			document.getElementById("style1")
+				.style.fontFamily="Lucida"				
+		}
+	</script>
+	<button type="button" onclick="myStyle()">Click Me</button>
+
+	<h2>Javascript do image manipulation</h2>
+
+	<script>
+		function selfie(a)
+		{
+			var photo;
+			if (a==2) 
+			{
+				photo="image/selfie1.jpg"
+
+			}
+			else
+			{
+				photo="image/selfie_edit.png"
+			}
+			document.getElementById('selfie').src=photo;
+		}
+
+	</script>
+
+
+
+
+	<img src="image/selfie1.jpg" width="300" height="300" id="selfie">
+	<p>
+		<button type="button" onclick="selfie(1)">Swicth On</button>
+		<button type="button" onclick="selfie(2)">Switch Off</button>
+	</p>
+
+	<h2>Alert Box @ Pop up Windows</h2>
+	<script>
+		{
+			alert("Assalamualaikum. \n Selamat Datang ke Website Aisyah !!!\nThank you for watching AI SAFFIAH")
+		}
+	</script>
+
+
+</body>
+</html

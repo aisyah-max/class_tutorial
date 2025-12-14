@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Table</title>
+
+	<style>
+		table, tr, th, td
+		{
+			border: 2px solid black;
+			border-collapse: collapse;
+		}
+
+	th, td
+	{
+		padding: 30px;
+	}
+
+	th
+	{
+		background-color: lightpink;
+		font-color: black;
+		text-align: center;
+	}
+	td:nth-child(odd)
+	{
+		background-color: lightgreen;
+
+	}
+	td:nth-child(even)
+	{
+		background-color: lightblue;
+	}
+
+	td
+	{
+		text-align: center;
+	}
+	td:hover
+	{
+		background-color: greenyellow;
+	}
+	</style>
+
+
+
+
+
+</head>
+<body>
+	<h1>Basic Table</h1>
+
+	<table style="width:100%">
+		<caption>Table 1: Basic HTML Table</caption>
+		<tr>
+			<th style="width:30%">Name </th>
+			<th style="width:15%">Student ID</th>
+			<th style="width:45%">Picture</th>
+			<th style="width:20%">Phone Num</th>
+		</tr>
+
+		<tr style="height:250px">
+			<td>Wan Aisyah Saffiah Binti Mohd Nawi</td>
+			<td>2023805284</td>
+			<td><img src="image/aisyahphoto2.jpeg" style="height: 100px;"></td>
+			<td>0179270304</td>
+		</tr>
+
+		<tr>
+			<td>Wan Aisyah Saffiah Binti Mohd Nawi</td>
+			<td>2023805284</td>
+			<td><img src="animation/catanimation.gif" style="height: 100px;"></td>
+			<td>0179270304</td>
+		</tr>
+
+		<tr>
+			<td>Wan Aisyah Saffiah Binti Mohd Nawi</td>
+			<td>2023805284</td>
+			<td><img src="image/closeupcoffee.jpg" style="height: 100px;"></td>
+			<td>0179270304</td>
+		</tr>
+	</table>
+
+	<h1>Colspan</h1>
+	<table style="width:100px">
+		<caption>Table 2: Colspan Table</caption>
+
+		<tr>
+			<th>Name</th>
+			<th>Student ID</th>
+			<th colspan="3">Subject</th>
+		</tr>
+
+		<tr>
+			<td>Wan Aisyah Saffiah Binti Mohd Nawi</td>
+			<td>2023805284</td>
+			<td>IMD318</td>
+			<td>IMD317</td>
+			<td>IMD316</td>
+		</tr>
+		
+	</table>
+	<h1>Rowspan</h1>
+
+	<table style="width:70%">
+		<tr>
+			<th>Name</th>
+			<td>Aisyah</td>
+		</tr>
+
+		<tr>
+			<th rowspan="2">Email</th>
+			<td>aisyahsaffiah05@gmail.com</td>
+
+		</tr>
+
+		<tr>
+			<td>2023805284@student.uitm.edu.my</td>
+		</tr>
+
+		<tr>
+			<th>Alamat</th>
+			<td rowspan="2">Kelantan</td>
+		</tr>
+
+		<tr>
+			<th>Alamat Surat</th>
+		</tr>
+		
+	</table>
+
+</body>
+</html>

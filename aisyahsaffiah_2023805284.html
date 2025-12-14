@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML EXERCISE JAVASCRIPT</title>
+</head>
+<body>
+
+<center><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1991.8807090415878!2d101.7108007063813!3d3.15748509920116!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc37d12d669c1f%3A0xc955b08cfc1aae29!2sSuria%20KLCC!5e0!3m2!1sen!2smy!4v1765096647928!5m2!1sen!2smy" width="600" height="450" style="border:4px dashed lightblue;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></center>
+
+	<h2>QUESTION 1</h2>
+	<p id="content1">Welcome to my page</p>
+	<button type="button" onclick='document.getElementById("content1").innerHTML="I love to learn web design"'>change content</button>
+
+	<h2>QUESTION 2</h2>
+	<p id="style1">Hello! Welcome to Faculty of Information Management</p>
+
+	<script>
+		function myStyle() 
+		{
+			document.getElementById("style1")
+			.style.fontSize="25px";
+			document.getElementById("style1")
+			.style.fontFamily="Courier New"
+			document.getElementById("style1")
+			.style.Color="blue"
+			document.getElementById("style1")
+			.style.backgroundColor="yellow";
+
+		}
+	</script>
+	<button type="button" onclick="myStyle()">Click here</button>
+
+	<h2>QUESTION 3</h2>
+
+	<script>
+		function selfie(a)
+		{
+			var photo;
+			if (a==2) 
+			{
+				photo="image/cartoonaisyah.jpg"
+
+			}
+			else
+			{
+				photo="image/cutesinchan2.jpg"
+			}
+			document.getElementById('selfie').src=photo;
+		}
+
+	</script>
+	<img src="image/cartoonaisyah.jpg" width="300" height="300" alt="the image of cartoonaisyah" id="selfie">
+	<p>
+		<button type="button" onclick="selfie(1)">Swicth On</button>
+		<button type="button" onclick="selfie(2)">Switch Off</button>
+	</p>
+
+	<script>
+		{
+			alert("Assalamualaikum\n Selamat datang ke kelas IMS456 \n Semoga kita beroleh ilmu bermanfaat.")
+		}
+	</script>
+
+</body>
+</html>
